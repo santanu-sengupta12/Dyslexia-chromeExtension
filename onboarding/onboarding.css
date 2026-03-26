@@ -1,0 +1,10 @@
+/* See the downloaded ZIP for the complete onboarding.css (~280 lines).
+   Key sections:
+   - .card          : white rounded card with shadow
+   - .comfort-btn   : 1-5 comfort scale buttons
+   - .confusion-chip: toggleable letter confusion chips  (e.g. b/d, p/q)
+   - .slider-group  : range sliders with live value display
+   - .color-row     : side-by-side color pickers
+   - .preview-box   : live font/color preview box
+   All styles use CSS custom properties (--primary, --bg, etc.)
+   for easy theming. */

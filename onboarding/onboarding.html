@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>ReadEase \u2013 Setup Your Profile</title>
+  <link rel="stylesheet" href="onboarding.css"/>
+</head>
+<body>
+<div class="page-wrapper">
+
+  <div class="progress-bar-container"><div class="progress-bar" id="progress-bar"></div></div>
+  <div class="step-indicator" id="step-indicator">Step 1 of 4</div>
+
+  <!-- STEP 1: Personal Info -->
+  <section class="card step" id="step-1" data-step="1">
+    <div class="card-icon">📚</div>
+    <h1 class="card-title">Welcome to ReadEase!</h1>
+    <p class="card-desc">Let's set up your personal reading profile in 4 quick steps.</p>
+    <div class="form-group">
+      <label for="name">Your name or nickname</label>
+      <input type="text" id="name" placeholder="e.g. Alex" maxlength="40"/>
+    </div>
+    <div class="form-group">
+      <label for="age-range">Age range</label>
+      <select id="age-range">
+        <option value="">\u2014 Select \u2014</option>
+        <option value="under-10">Under 10</option>
+        <option value="10-14">10 \u2013 14</option>
+        <option value="15-18">15 \u2013 18</option>
+        <option value="19-30">19 \u2013 30</option>
+        <option value="31-50">31 \u2013 50</option>
+        <option value="50+">50+</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>How comfortable is reading for you?</label>
+      <div class="comfort-scale">
+        <span class="comfort-label">Very hard</span>
+        <div class="comfort-buttons">
+          <button class="comfort-btn" data-val="1">1</button>
+          <button class="comfort-btn" data-val="2">2</button>
+          <button class="comfort-btn" data-val="3">3</button>
+          <button class="comfort-btn" data-val="4">4</button>
+          <button class="comfort-btn" data-val="5">5</button>
+        </div>
+        <span class="comfort-label">Very easy</span>
+      </div>
+      <div class="comfort-selected" id="comfort-selected">Tap a number above</div>
+    </div>
+    <button class="btn btn-primary btn-next" data-next="2">Next →</button>
+  </section>
+
+  <!-- STEP 2: Words & Letters -->
+  <section class="card step hidden" id="step-2" data-step="2">
+    <div class="card-icon">🔤</div>
+    <h2 class="card-title">Words & Letters You Find Tricky</h2>
+    <p class="card-desc">Tell us which words or letter pairs confuse you.</p>
+    <div class="form-group">
+      <label for="difficult-words">Difficult words (comma-separated)</label>
+      <textarea id="difficult-words" rows="3"
+        placeholder="e.g. because, their, friend, through, Wednesday"></textarea>
+    </div>
+    <div class="form-group">
+      <label>Common letter confusions (tap all that apply)</label>
+      <div class="confusion-grid" id="confusion-grid"></div>
+    </div>
+    <div class="form-group">
+      <label for="custom-confusions">Custom pairs (e.g. was/saw)</label>
+      <input type="text" id="custom-confusions" placeholder="e.g. b/d, p/q, was/saw"/>
+    </div>
+    <div class="nav-row">
+      <button class="btn btn-outline" data-prev="1">← Back</button>
+      <button class="btn btn-primary" data-next="3">Next →</button>
+    </div>
+  </section>
+
+  <!-- STEP 3: Preferences -->
+  <section class="card step hidden" id="step-3" data-step="3">
+    <div class="card-icon">🎨</div>
+    <h2 class="card-title">Personalise Your Reading</h2>
+    <div class="form-group">
+      <label for="font-select">Font</label>
+      <select id="font-select">
+        <option value="OpenDyslexic">OpenDyslexic (recommended)</option>
+        <option value="Arial">Arial</option>
+        <option value="Verdana">Verdana</option>
+        <option value="Comic Sans MS">Comic Sans MS</option>
+        <option value="Trebuchet MS">Trebuchet MS</option>
+      </select>
+    </div>
+    <div class="form-group slider-group">
+      <label>Font size: <strong id="fs-val">18</strong>px</label>
+      <input type="range" id="font-size" min="12" max="32" value="18"/>
+    </div>
+    <div class="form-group slider-group">
+      <label>Letter spacing: <strong id="ls-val">0.12</strong>em</label>
+      <input type="range" id="letter-spacing" min="0" max="0.4" value="0.12" step="0.01"/>
+    </div>
+    <div class="form-group slider-group">
+      <label>Line height: <strong id="lh-val">1.8</strong></label>
+      <input type="range" id="line-height" min="1.2" max="3.0" value="1.8" step="0.1"/>
+    </div>
+    <div class="form-group slider-group">
+      <label>Word spacing: <strong id="ws-val">0.16</strong>em</label>
+      <input type="range" id="word-spacing" min="0" max="0.5" value="0.16" step="0.01"/>
+    </div>
+    <div class="color-row">
+      <div class="form-group">
+        <label>Text colour</label>
+        <div class="color-picker-row">
+          <input type="color" id="text-color" value="#1a1a2e"/>
+          <span class="color-label" id="text-color-label">#1a1a2e</span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Background colour</label>
+        <div class="color-picker-row">
+          <input type="color" id="bg-color" value="#fffde7"/>
+          <span class="color-label" id="bg-color-label">#fffde7</span>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Highlight colour</label>
+        <div class="color-picker-row">
+          <input type="color" id="highlight-color" value="#ffcc02"/>
+          <span class="color-label" id="hl-color-label">#ffcc02</span>
+        </div>
+      </div>
+    </div>
+    <div class="check-row">
+      <input type="checkbox" id="highlight-difficult" checked/>
+      <label for="highlight-difficult">Highlight difficult words on pages</label>
+    </div>
+    <div class="check-row">
+      <input type="checkbox" id="safe-mode"/>
+      <label for="safe-mode">Safe mode (spacing only \u2013 use on complex pages)</label>
+    </div>
+    <div class="preview-box" id="preview-box">
+      <p id="preview-text">The quick brown fox jumps over the lazy dog. Reading is fun!</p>
+    </div>
+    <div class="nav-row">
+      <button class="btn btn-outline" data-prev="2">← Back</button>
+      <button class="btn btn-primary" data-next="4">Next →</button>
+    </div>
+  </section>
+
+  <!-- STEP 4: Done -->
+  <section class="card step hidden" id="step-4" data-step="4">
+    <div class="card-icon">🎉</div>
+    <h2 class="card-title">You're all set!</h2>
+    <p class="card-desc">Your profile has been saved. ReadEase will now adapt webpages to your preferences.</p>
+    <div class="summary-box" id="summary-box"></div>
+    <button class="btn btn-primary" id="btn-finish">Start Reading 📚</button>
+    <button class="btn btn-outline" id="btn-run-test" style="margin-top:10px">
+      🧪 Run a Quick Dyslexia Test First
+    </button>
+  </section>
+
+</div>
+<script src="onboarding.js"></script>
+</body></html>

@@ -1,0 +1,8 @@
+/* See the downloaded ZIP for complete test.css (~200 lines).
+   Key selectors:
+   .question-stimulus  : large monospace stimulus display (font-size 28px)
+   .answer-btn         : grid answer buttons with :hover, .correct, .incorrect states
+   .feedback           : correct-fb (green) / incorrect-fb (red) feedback text
+   .results-grid       : 2-column percentage score chips per section
+   .detected-box       : yellow warning box listing detected confusion patterns
+   .detected-tag       : individual monospace confusion tag chips (e.g. b/d, was/saw) */

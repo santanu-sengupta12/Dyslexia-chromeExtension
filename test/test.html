@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>ReadEase \u2013 Test Me</title>
+  <link rel="stylesheet" href="test.css"/>
+</head>
+<body>
+<div class="page-wrapper">
+
+  <header class="test-header">
+    <span class="logo">📚 ReadEase</span>
+    <span class="header-title">Quick Reading Test</span>
+  </header>
+
+  <!-- Intro -->
+  <section id="intro-card" class="card">
+    <div class="card-icon">🧪</div>
+    <h1 class="card-title">Let's Find Your Tricky Spots</h1>
+    <p class="card-desc">
+      4 short sections based on TOD\u2122 research. Takes 3\u20135 minutes.
+      Results stay on your device.
+    </p>
+    <div class="test-sections-list">
+      <div class="ts-item">🔤 <strong>Letter ID</strong> \u2013 identify confusable letters (b/d/p/q)</div>
+      <div class="ts-item">📝 <strong>Word Choice</strong> \u2013 spot the correctly spelled word</div>
+      <div class="ts-item">🔊 <strong>Word Patterns</strong> \u2013 which group looks like a real word?</div>
+      <div class="ts-item">📖 <strong>Pseudowords</strong> \u2013 which made-up word could be English?</div>
+    </div>
+    <button class="btn btn-primary" id="btn-start-test">Begin Test →</button>
+    <p class="skip-link"><a href="#" id="btn-skip">Skip and go back</a></p>
+  </section>
+
+  <!-- Test Area -->
+  <section id="test-area" class="hidden">
+    <div class="test-progress"><div class="test-progress-bar" id="test-progress-bar"></div></div>
+    <div class="test-meta">
+      <span id="test-section-label" class="section-label"></span>
+      <span id="test-q-counter" class="q-counter"></span>
+    </div>
+    <div class="card question-card" id="question-card">
+      <p class="question-instruction" id="q-instruction"></p>
+      <div class="question-stimulus" id="q-stimulus"></div>
+      <div class="answer-grid" id="answer-grid"></div>
+      <div class="feedback" id="q-feedback"></div>
+      <button class="btn btn-primary" id="btn-next-q" style="margin-top:16px;display:none">Next →</button>
+    </div>
+  </section>
+
+  <!-- Results -->
+  <section id="results-card" class="card hidden">
+    <div class="card-icon">📊</div>
+    <h2 class="card-title">Your Results</h2>
+    <p class="card-desc" id="results-intro"></p>
+    <div class="results-grid" id="results-grid"></div>
+    <div class="detected-box" id="detected-box"></div>
+    <div class="btn-row">
+      <button class="btn btn-primary" id="btn-save-results">💾 Save to Profile</button>
+      <button class="btn btn-outline" id="btn-retake">Retake Test</button>
+    </div>
+    <p class="skip-link" style="margin-top:12px"><a href="#" id="btn-close">Close</a></p>
+  </section>
+
+</div>
+<script src="test.js"></script>
+</body></html>

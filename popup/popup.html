@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ReadEase</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-left">
+      <span class="logo">📚</span>
+      <span class="app-name">ReadEase</span>
+    </div>
+    <button id="btn-settings" class="icon-btn" title="Open Settings">⚙️</button>
+  </header>
+
+  <section id="no-profile" class="card hidden">
+    <p class="card-text">You haven't set up your reading profile yet.</p>
+    <button id="btn-setup" class="btn btn-primary">Set Up Profile →</button>
+  </section>
+
+  <section id="main-controls" class="hidden">
+    <div class="greeting" id="greeting">Hi there! 👋</div>
+
+    <div class="toggle-row">
+      <span class="toggle-label">Reading Mode</span>
+      <label class="toggle-switch">
+        <input type="checkbox" id="mode-toggle" />
+        <span class="toggle-slider"></span>
+      </label>
+    </div>
+    <p class="toggle-status" id="toggle-status">Mode is OFF</p>
+
+    <div class="stats-row">
+      <div class="stat-chip">
+        <span class="stat-num" id="difficult-count">0</span>
+        <span class="stat-lbl">Tricky Words</span>
+      </div>
+      <div class="stat-chip">
+        <span class="stat-num" id="font-name">\u2013</span>
+        <span class="stat-lbl">Font</span>
+      </div>
+    </div>
+
+    <div class="action-row">
+      <button id="btn-test" class="btn btn-secondary">🧪 Test Me</button>
+      <button id="btn-edit" class="btn btn-secondary">✏️ Edit Profile</button>
+    </div>
+
+    <button id="btn-reset" class="btn btn-danger-sm">Reset All Data</button>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>
